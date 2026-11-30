@@ -182,6 +182,9 @@ header{
   border: 1px solid black;
   text-align: center;
 }
+.blue-hover:hover{
+  cursor: pointer;
+}
 .small-button {
   border: 1px solid black;
   padding: 5px;

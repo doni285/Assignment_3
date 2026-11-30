@@ -22,8 +22,7 @@ const days = [monday, tuesday, wednesday, thursday, friday];
 days.forEach((day) => {
   day.addEventListener("click", () => {
     if (day.classList.contains("clicked")) {
-      day.classList.remove("clicked");
-      totalDays--;
+      totalDays;
     } else {
       day.classList.add("clicked");
       totalDays++;
